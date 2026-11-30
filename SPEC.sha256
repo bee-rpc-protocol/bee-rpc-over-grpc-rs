@@ -1,6 +1,6 @@
-7d96eaf666916fea702fd03a97f03a414a6dd8129f465f06a94761504dc7feb8  crates/bee-rpc/protos/SOURCE
-aa8a8f401f9c4433d30580168177dfad1849373111c1a2a33de8fa2bc9a9197e  crates/bee-rpc/protos/buffer.proto
-f41f00585f6cd924438901e65a0a05ada20ecfe05f3aff7817bc4fdd778abd13  crates/bee-rpc/src/gen/buffer.rs
+e66c2ea76419b1000ccf2e412bf819d40b163d68fc411e3cbffb5de4cd11eee9  crates/bee-rpc/protos/SOURCE
+ea3ca881c6170a408c466f66bd28bfa5335e00e552e8898c8c705eeb60da7054  crates/bee-rpc/protos/buffer.proto
+97e08a3e5123b75f8568369895ea1007ac2b4c3e24eaf79c62a4e53eb92c931a  crates/bee-rpc/src/gen/buffer.rs
 39beca9227207d71a580a58d7759f31929003bf327c90f72855e6bd0188667af  crates/bee-rpc/tests/bee_file.rs
 3916421be425c0f45af04ed1451eec3936a95d32e3e327807b3ec45b198a127f  crates/bee-rpc/tests/common/mod.rs
 0f4fc0d73f1a77c65cca3cba29403db27d0fa795920772d1654e146a31c9d5b7  crates/bee-rpc/tests/hash.rs
